@@ -1,0 +1,217 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#08172f">
+  <meta name="description" content="NOOR DIGITAL HUB — a premium AI creative workspace for prompts, content, websites, apps, documents and campaign ideas.">
+  <title>NOOR DIGITAL HUB | AI Creative Workspace</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&family=Playfair+Display:wght@600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="ambient ambient-one"></div>
+  <div class="ambient ambient-two"></div>
+
+  <aside class="sidebar" id="sidebar" aria-label="Primary navigation">
+    <div class="brand">
+      <div class="brand-mark" aria-hidden="true"><span>N</span></div>
+      <div><strong>NOOR</strong><small>DIGITAL HUB</small></div>
+    </div>
+    <nav class="nav-scroll">
+      <button class="nav-link active" data-page="home"><span class="nav-icon">⌂</span><span>Home Dashboard</span></button>
+      <p class="nav-heading">Creative Studio</p>
+      <button class="nav-link" data-page="image"><span class="nav-icon">◫</span><span>AI Image Studio</span></button>
+      <button class="nav-link" data-page="video"><span class="nav-icon">▶</span><span>AI Video Studio</span></button>
+      <button class="nav-link" data-page="prompt"><span class="nav-icon">✦</span><span>Prompt Master</span></button>
+      <button class="nav-link" data-page="agent"><span class="nav-icon">◎</span><span>AI Agent Builder</span></button>
+      <p class="nav-heading">Builders</p>
+      <button class="nav-link" data-page="website"><span class="nav-icon">▱</span><span>Website Builder</span></button>
+      <button class="nav-link" data-page="app"><span class="nav-icon">▣</span><span>Android App Builder</span></button>
+      <button class="nav-link" data-page="ugc"><span class="nav-icon">◉</span><span>UGC Ads Studio</span></button>
+      <button class="nav-link" data-page="content"><span class="nav-icon">✎</span><span>Content Studio</span></button>
+      <p class="nav-heading">Publishing</p>
+      <button class="nav-link" data-page="youtube"><span class="nav-icon">▶</span><span>YouTube Studio</span></button>
+      <button class="nav-link" data-page="facebook"><span class="nav-icon">f</span><span>Facebook Studio</span></button>
+      <button class="nav-link" data-page="document"><span class="nav-icon">▤</span><span>Document Studio</span></button>
+      <p class="nav-heading">Workspace</p>
+      <button class="nav-link" data-page="projects"><span class="nav-icon">▦</span><span>My Projects</span></button>
+      <button class="nav-link" data-page="library"><span class="nav-icon">⌑</span><span>Prompt Library</span></button>
+      <button class="nav-link" data-page="history"><span class="nav-icon">↺</span><span>History</span></button>
+      <button class="nav-link" data-page="settings"><span class="nav-icon">⚙</span><span>Settings</span></button>
+      <button class="nav-link" data-page="about"><span class="nav-icon">i</span><span>About Us</span></button>
+      <button class="nav-link" data-page="contact"><span class="nav-icon">✉</span><span>Contact Us</span></button>
+    </nav>
+  </aside>
+
+  <div class="main-shell">
+    <header class="topbar">
+      <button class="icon-btn menu-btn" id="menuBtn" aria-label="Open menu">☰</button>
+      <div class="topbar-search">
+        <span aria-hidden="true">⌕</span>
+        <input id="globalSearch" type="search" placeholder="Search workspace..." aria-label="Search workspace">
+      </div>
+      <div class="top-actions">
+        <button class="icon-btn" id="themeBtn" aria-label="Toggle theme">☾</button>
+        <button class="icon-btn notification-btn" id="notificationBtn" aria-label="Notifications">♢<span class="notification-dot"></span></button>
+        <button class="profile" id="profileBtn" aria-label="Open profile">
+          <span class="avatar">NO</span>
+          <span class="profile-copy"><strong>Noor Creator</strong><small>Premium Member</small></span>
+          <span>⌄</span>
+        </button>
+      </div>
+    </header>
+
+    <main id="app" class="app-main">
+      <section class="page active" id="page-home">
+        <div class="hero">
+          <div class="hero-copy">
+            <div class="eyebrow"><span></span> AI CREATIVE COMMAND CENTER</div>
+            <h1>Turn ideas into<br><em>remarkable realities.</em></h1>
+            <p>Create, refine and publish exceptional digital work with a premium suite of AI-assisted creative tools.</p>
+            <div class="hero-actions">
+              <button class="btn btn-primary" data-go="prompt">Start Creating <span>→</span></button>
+              <button class="btn btn-ghost" data-go="projects">View Projects</button>
+            </div>
+          </div>
+          <div class="hero-visual" aria-label="AI creative dashboard preview">
+            <div class="orb orb-one"></div>
+            <div class="orb orb-two"></div>
+            <div class="floating-card card-a"><span>✦</span><div><small>Prompt Score</small><strong>96%</strong></div></div>
+            <div class="floating-card card-b"><span>◫</span><div><small>Projects</small><strong id="heroProjectCount">0</strong></div></div>
+            <div class="visual-center"><div class="visual-ring"><div class="visual-core">N</div></div></div>
+          </div>
+        </div>
+
+        <div class="section-heading"><div><span class="kicker">CREATE</span><h2>Creative tools</h2></div><button class="text-btn" data-go="library">Explore library →</button></div>
+        <div class="tool-grid">
+          <article class="tool-card featured" data-go="image"><div class="tool-icon gold">◫</div><span class="tag">VISUAL</span><h3>AI Image Studio</h3><p>Craft detailed prompts for stunning campaign visuals.</p><div class="card-link">Open studio <span>→</span></div></article>
+          <article class="tool-card" data-go="video"><div class="tool-icon pink">▶</div><span class="tag">MOTION</span><h3>AI Video Studio</h3><p>Build cinematic shot sequences and direction briefs.</p><div class="card-link">Open studio <span>→</span></div></article>
+          <article class="tool-card" data-go="prompt"><div class="tool-icon blue">✦</div><span class="tag">INTELLIGENCE</span><h3>Prompt Master</h3><p>Transform simple ideas into professional prompts.</p><div class="card-link">Open studio <span>→</span></div></article>
+          <article class="tool-card" data-go="website"><div class="tool-icon violet">▱</div><span class="tag">BUILD</span><h3>Website Builder</h3><p>Generate a complete website blueprint and brief.</p><div class="card-link">Open studio <span>→</span></div></article>
+        </div>
+
+        <div class="dashboard-grid">
+          <section class="panel recent-panel"><div class="panel-heading"><div><span class="kicker">WORKSPACE</span><h2>Recent projects</h2></div><button class="text-btn" data-go="projects">View all</button></div><div id="recentProjects" class="recent-list"></div></section>
+          <section class="panel activity-panel"><div class="panel-heading"><div><span class="kicker">ACTIVITY</span><h2>Daily momentum</h2></div></div><div class="momentum"><div class="score-ring">78<small>%</small></div><div><strong>Great pace</strong><p>Complete 2 more tasks to reach today's goal.</p></div></div><div class="activity-bars" aria-label="Weekly activity chart"><span style="--h:42%"></span><span style="--h:68%"></span><span style="--h:54%"></span><span style="--h:82%"></span><span style="--h:66%"></span><span style="--h:94%"></span><span class="today" style="--h:78%"></span></div></section>
+        </div>
+      </section>
+
+      <section class="page" id="page-image">
+        <div class="page-header"><div><span class="kicker">VISUAL CREATION</span><h1>AI Image Studio</h1><p>Design a production-ready prompt for any AI image platform.</p></div><span class="demo-badge">DEMO GENERATOR</span></div>
+        <div class="studio-layout">
+          <form class="studio-form panel" id="imageForm">
+            <div class="form-grid">
+              <label class="full">Subject<textarea name="subject" required placeholder="e.g. A confident perfume founder in a luxury studio"></textarea></label>
+              <label>Visual style<select name="style"><option>Cinematic</option><option>Editorial photography</option><option>3D render</option><option>Minimal luxury</option><option>Watercolor</option><option>Futuristic</option></select></label>
+              <label>Lighting<select name="lighting"><option>Soft natural light</option><option>Golden hour</option><option>Studio rim light</option><option>Neon lighting</option><option>Volumetric dramatic</option></select></label>
+              <label>Background<input name="background" placeholder="e.g. Marble and silk"></label>
+              <label>Composition<select name="composition"><option>Wide angle</option><option>Portrait close-up</option><option>Rule of thirds</option><option>Centered symmetry</option><option>Overhead view</option></select></label>
+              <label class="full">Extra details<input name="details" placeholder="Color palette, mood, lens, texture..."></label>
+            </div>
+            <div class="form-actions"><button type="submit" class="btn btn-primary">Generate Prompt ✦</button><button type="reset" class="btn btn-ghost">Reset</button></div>
+          </form>
+          <aside class="output-panel panel"><div class="output-heading"><h3>Generated prompt</h3><span id="imageStatus" class="status-dot"></span></div><textarea id="imageOutput" class="result-box" readonly placeholder="Your detailed image prompt will appear here..."></textarea><div class="output-actions"><button class="btn btn-small" data-copy="#imageOutput">Copy</button><button class="btn btn-small btn-save" data-save="Image prompt" data-output="#imageOutput">Save</button></div></aside>
+        </div>
+      </section>
+
+      <section class="page" id="page-video">
+        <div class="page-header"><div><span class="kicker">MOTION CREATION</span><h1>AI Video Studio</h1><p>Turn an idea into a clear, cinematic video direction brief.</p></div><span class="demo-badge">DEMO GENERATOR</span></div>
+        <div class="studio-layout"><form class="studio-form panel" id="videoForm"><div class="form-grid"><label class="full">Concept<textarea name="concept" required placeholder="e.g. A premium skincare brand launch in a desert oasis"></textarea></label><label>Scenes<input name="scenes" type="number" min="1" max="20" value="5"></label><label>Duration<select name="duration"><option>15 seconds</option><option>30 seconds</option><option>60 seconds</option><option>2 minutes</option></select></label><label>Camera movement<select name="camera"><option>Slow push-in</option><option>Orbit shot</option><option>Handheld dynamic</option><option>Aerial dolly</option><option>Macro tracking</option></select></label><label>Visual tone<select name="tone"><option>Cinematic</option><option>Commercial</option><option>Documentary</option><option>Luxury editorial</option></select></label><label class="full">Voiceover<textarea name="voiceover" placeholder="Narration, hook, call to action..."></textarea></label></div><div class="form-actions"><button type="submit" class="btn btn-primary">Build Video Prompt ✦</button></div></form><aside class="output-panel panel"><div class="output-heading"><h3>Production brief</h3></div><textarea id="videoOutput" class="result-box" readonly placeholder="Your video brief will appear here..."></textarea><div class="output-actions"><button class="btn btn-small" data-copy="#videoOutput">Copy</button><button class="btn btn-small btn-save" data-save="Video prompt" data-output="#videoOutput">Save</button></div></aside></div>
+      </section>
+
+      <section class="page" id="page-prompt">
+        <div class="page-header"><div><span class="kicker">PROMPT INTELLIGENCE</span><h1>Prompt Master</h1><p>Expand a simple instruction into a structured, professional prompt.</p></div></div>
+        <div class="studio-layout"><form class="studio-form panel" id="promptForm"><div class="form-grid"><label class="full">Your simple instruction<textarea name="instruction" required placeholder="e.g. Make a social post for my handmade jewelry brand"></textarea></label><label>Prompt type<select name="type"><option>Marketing</option><option>Image generation</option><option>Video generation</option><option>Writing</option><option>Website</option><option>App</option></select></label><label>Audience<input name="audience" placeholder="e.g. Women aged 25–40"></label><label>Tone<select name="tone"><option>Premium</option><option>Friendly</option><option>Bold</option><option>Minimal</option><option>Educational</option></select></label><label>Language<select name="language"><option>English</option><option>Arabic</option><option>Urdu</option><option>French</option><option>Spanish</option></select></label></div><div class="form-actions"><button type="submit" class="btn btn-primary">Enhance Prompt ✦</button></div></form><aside class="output-panel panel"><div class="output-heading"><h3>Professional prompt</h3></div><textarea id="promptOutput" class="result-box" readonly></textarea><div class="output-actions"><button class="btn btn-small" data-copy="#promptOutput">Copy</button><button class="btn btn-small btn-save" data-save="Master prompt" data-output="#promptOutput">Save</button></div></aside></div>
+      </section>
+
+      <section class="page" id="page-agent">
+        <div class="page-header"><div><span class="kicker">AUTOMATION</span><h1>AI Agent Builder</h1><p>Define a specialized AI agent for repeatable creative workflows.</p></div></div>
+        <div class="studio-layout"><form class="studio-form panel" id="agentForm"><div class="form-grid"><label class="full">Agent name<input name="name" required placeholder="e.g. Brand Strategy Partner"></label><label class="full">Role<input name="role" required placeholder="e.g. Luxury brand content strategist"></label><label class="full">Core instructions<textarea name="instructions" required placeholder="Describe goals, boundaries, response style and sources..."></textarea></label><label>Response style<select name="style"><option>Structured</option><option>Conversational</option><option>Concise</option><option>Executive</option></select></label><label>Tools<select name="tools"><option>Prompt library</option><option>Web research</option><option>Document drafting</option><option>Content calendar</option></select></label></div><div class="form-actions"><button type="submit" class="btn btn-primary">Create Agent Brief</button></div></form><aside class="output-panel panel"><div class="output-heading"><h3>Agent configuration</h3></div><textarea id="agentOutput" class="result-box" readonly></textarea><div class="output-actions"><button class="btn btn-small" data-copy="#agentOutput">Copy</button><button class="btn btn-small btn-save" data-save="AI Agent" data-output="#agentOutput">Save</button></div></aside></div>
+      </section>
+
+      <section class="page" id="page-website">
+        <div class="page-header"><div><span class="kicker">WEB BUILD</span><h1>Website Builder</h1><p>Create a complete structure and build brief for a professional website.</p></div></div>
+        <div class="studio-layout"><form class="studio-form panel" id="websiteForm"><div class="form-grid"><label class="full">Business / idea<input name="business" required placeholder="e.g. Boutique interior design studio"></label><label>Website type<select name="type"><option>Business</option><option>Portfolio</option><option>E-commerce</option><option>Landing page</option><option>Blog</option><option>SaaS</option></select></label><label>Visual style<select name="style"><option>Modern luxury</option><option>Minimal</option><option>Bold editorial</option><option>Playful</option><option>Corporate</option></select></label><label class="full">Key pages<textarea name="pages" placeholder="Home, About, Services, Work, Contact"></textarea></label><label class="full">Brand notes<textarea name="notes" placeholder="Brand personality, colors, goals, required features..."></textarea></label></div><div class="form-actions"><button type="submit" class="btn btn-primary">Generate Website Brief</button></div></form><aside class="output-panel panel"><div class="output-heading"><h3>Website blueprint</h3></div><textarea id="websiteOutput" class="result-box" readonly></textarea><div class="output-actions"><button class="btn btn-small" data-copy="#websiteOutput">Copy</button><button class="btn btn-small btn-save" data-save="Website brief" data-output="#websiteOutput">Save</button></div></aside></div>
+      </section>
+
+      <section class="page" id="page-app">
+        <div class="page-header"><div><span class="kicker">MOBILE BUILD</span><h1>Android App Builder</h1><p>Turn an app idea into a structured product and development brief.</p></div></div>
+        <div class="studio-layout"><form class="studio-form panel" id="appForm"><div class="form-grid"><label class="full">App concept<textarea name="concept" required placeholder="Describe what the app does and who uses it"></textarea></label><label>App category<select name="category"><option>Productivity</option><option>Health & Fitness</option><option>Education</option><option>Shopping</option><option>Social</option><option>Finance</option></select></label><label>Core theme<input name="theme" placeholder="e.g. Calm, premium, energetic"></label><label class="full">Essential features<textarea name="features" placeholder="Account, dashboard, search, notifications, payments..."></textarea></label></div><div class="form-actions"><button type="submit" class="btn btn-primary">Generate App Brief</button></div></form><aside class="output-panel panel"><div class="output-heading"><h3>Android product brief</h3></div><textarea id="appOutput" class="result-box" readonly></textarea><div class="output-actions"><button class="btn btn-small" data-copy="#appOutput">Copy</button><button class="btn btn-small btn-save" data-save="Android app brief" data-output="#appOutput">Save</button></div></aside></div>
+      </section>
+
+      <section class="page" id="page-ugc">
+        <div class="page-header"><div><span class="kicker">PERFORMANCE CREATIVE</span><h1>UGC Ads Studio</h1><p>Build authentic, conversion-focused user-generated ad concepts.</p></div></div>
+        <div class="studio-layout"><form class="studio-form panel" id="ugcForm"><div class="form-grid"><label class="full">Product or service<textarea name="product" required placeholder="What are you advertising?"></textarea></label><label>Creator type<select name="creator"><option>Beauty creator</option><option>Tech reviewer</option><option>Lifestyle storyteller</option><option>Founder</option><option>Expert</option></select></label><label>Hook style<select name="hook"><option>Problem–solution</option><option>Unboxing</option><option>Before–after</option><option>Myth–busting</option><option>Testimonial</option></select></label><label class="full">Audience<input name="audience" placeholder="Who should watch and buy?"></label><label class="full">Call to action<input name="cta" placeholder="e.g. Shop now and get 20% off"></label></div><div class="form-actions"><button type="submit" class="btn btn-primary">Create UGC Script</button></div></form><aside class="output-panel panel"><div class="output-heading"><h3>UGC ad prompt</h3></div><textarea id="ugcOutput" class="result-box" readonly></textarea><div class="output-actions"><button class="btn btn-small" data-copy="#ugcOutput">Copy</button><button class="btn btn-small btn-save" data-save="UGC ad" data-output="#ugcOutput">Save</button></div></aside></div>
+      </section>
+
+      <section class="page" id="page-content">
+        <div class="page-header"><div><span class="kicker">CONTENT SYSTEM</span><h1>Content Creation Studio</h1><p>Generate an adaptable campaign outline for social and editorial channels.</p></div></div>
+        <div class="studio-layout"><form class="studio-form panel" id="contentForm"><div class="form-grid"><label class="full">Campaign topic<textarea name="topic" required placeholder="e.g. Launching a sustainable clothing collection"></textarea></label><label>Format<select name="format"><option>Social campaign</option><option>Blog article</option><option>Email sequence</option><option>Newsletter</option><option>Case study</option></select></label><label>Audience<input name="audience" placeholder="Target audience"></label><label>Primary goal<select name="goal"><option>Awareness</option><option>Engagement</option><option>Lead generation</option><option>Sales</option><option>Community</option></select></label><label>Brand voice<select name="voice"><option>Premium</option><option>Inspirational</option><option>Informative</option><option>Conversational</option></select></label></div><div class="form-actions"><button type="submit" class="btn btn-primary">Create Content Plan</button></div></form><aside class="output-panel panel"><div class="output-heading"><h3>Campaign brief</h3></div><textarea id="contentOutput" class="result-box" readonly></textarea><div class="output-actions"><button class="btn btn-small" data-copy="#contentOutput">Copy</button><button class="btn btn-small btn-save" data-save="Content plan" data-output="#contentOutput">Save</button></div></aside></div>
+      </section>
+
+      <section class="page" id="page-youtube">
+        <div class="page-header"><div><span class="kicker">VIDEO PUBLISHING</span><h1>YouTube Studio</h1><p>Create scroll-stopping titles and structured video descriptions.</p></div></div>
+        <div class="studio-layout"><form class="studio-form panel" id="youtubeForm"><div class="form-grid"><label class="full">Video topic<textarea name="topic" required placeholder="What is the video about?"></textarea></label><label>Format<select name="format"><option>Tutorial</option><option>Review</option><option>Vlog</option><option>Interview</option><option>Documentary</option></select></label><label>Target audience<input name="audience" placeholder="Who is watching?"></label><label>CTA<input name="cta" placeholder="Subscribe, visit, download..."></label></div><div class="form-actions"><button type="submit" class="btn btn-primary">Generate YouTube Package</button></div></form><aside class="output-panel panel"><div class="output-heading"><h3>Title & description</h3></div><textarea id="youtubeOutput" class="result-box" readonly></textarea><div class="output-actions"><button class="btn btn-small" data-copy="#youtubeOutput">Copy</button><button class="btn btn-small btn-save" data-save="YouTube package" data-output="#youtubeOutput">Save</button></div></aside></div>
+      </section>
+
+      <section class="page" id="page-facebook">
+        <div class="page-header"><div><span class="kicker">SOCIAL PUBLISHING</span><h1>Facebook Studio</h1><p>Draft engaging Facebook posts for community and campaign growth.</p></div></div>
+        <div class="studio-layout"><form class="studio-form panel" id="facebookForm"><div class="form-grid"><label class="full">Post purpose<textarea name="purpose" required placeholder="Announce, educate, tell a story or promote"></textarea></label><label>Post type<select name="type"><option>Business announcement</option><option>Story</option><option>Educational tip</option><option>Offer</option><option>Community question</option></select></label><label>Tone<select name="tone"><option>Warm</option><option>Professional</option><option>Conversational</option><option>Inspirational</option></select></label><label class="full">Keywords<input name="keywords" placeholder="Comma-separated themes or hashtags"></label></div><div class="form-actions"><button type="submit" class="btn btn-primary">Generate Facebook Post</button></div></form><aside class="output-panel panel"><div class="output-heading"><h3>Facebook draft</h3></div><textarea id="facebookOutput" class="result-box" readonly></textarea><div class="output-actions"><button class="btn btn-small" data-copy="#facebookOutput">Copy</button><button class="btn btn-small btn-save" data-save="Facebook post" data-output="#facebookOutput">Save</button></div></aside></div>
+      </section>
+
+      <section class="page" id="page-document">
+        <div class="page-header"><div><span class="kicker">DOCUMENT ASSISTANT</span><h1>Document Studio</h1><p>Create polished outlines for CVs, letters and reports.</p></div></div>
+        <div class="studio-layout"><form class="studio-form panel" id="documentForm"><div class="form-grid"><label>Document type<select name="type"><option>Professional CV</option><option>Cover letter</option><option>Business report</option><option>Proposal</option><option>Meeting brief</option></select></label><label>Purpose<input name="purpose" required placeholder="e.g. Apply for a marketing director role"></label><label class="full">Key information<textarea name="details" required placeholder="Experience, achievements, audience, sections or goals"></textarea></label><label>Tone<select name="tone"><option>Professional</option><option>Formal</option><option>Persuasive</option><option>Academic</option></select></label></div><div class="form-actions"><button type="submit" class="btn btn-primary">Create Document Draft</button></div></form><aside class="output-panel panel"><div class="output-heading"><h3>Document outline</h3></div><textarea id="documentOutput" class="result-box" readonly></textarea><div class="output-actions"><button class="btn btn-small" data-copy="#documentOutput">Copy</button><button class="btn btn-small btn-save" data-save="Document draft" data-output="#documentOutput">Save</button></div></aside></div>
+      </section>
+
+      <section class="page" id="page-projects">
+        <div class="page-header"><div><span class="kicker">WORKSPACE</span><h1>My Projects</h1><p>Manage the prompts and briefs saved across your workspace.</p></div><button class="btn btn-primary" data-go="prompt">New project</button></div>
+        <div class="library-toolbar"><div class="topbar-search"><span>⌕</span><input id="projectSearch" type="search" placeholder="Search saved projects..." aria-label="Search saved projects"></div><select id="projectFilter" aria-label="Filter projects"><option value="all">All types</option></select></div>
+        <div id="projectList" class="project-grid"></div>
+      </section>
+
+      <section class="page" id="page-library">
+        <div class="page-header"><div><span class="kicker">INSPIRATION</span><h1>Prompt Library</h1><p>A curated starting point for premium creative prompts.</p></div></div>
+        <div class="library-grid" id="libraryGrid"></div>
+      </section>
+
+      <section class="page" id="page-history">
+        <div class="page-header"><div><span class="kicker">ACTIVITY</span><h1>History</h1><p>Review and reuse your most recent workspace actions.</p></div><button class="btn btn-ghost" id="clearHistory">Clear history</button></div>
+        <div class="panel"><div id="historyList" class="history-list"></div></div>
+      </section>
+
+      <section class="page" id="page-settings">
+        <div class="page-header"><div><span class="kicker">PREFERENCES</span><h1>Settings</h1><p>Personalize your creative workspace.</p></div></div>
+        <div class="settings-grid">
+          <section class="panel setting-card"><h3>Appearance</h3><label class="toggle-row"><span><strong>Dark workspace</strong><small>Use the premium midnight theme</small></span><input type="checkbox" id="darkModeSetting" checked></label><label class="toggle-row"><span><strong>Interface motion</strong><small>Enable subtle visual animations</small></span><input type="checkbox" id="motionSetting" checked></label></section>
+          <section class="panel setting-card"><h3>Workspace details</h3><label>Display name<input id="displayName" value="Noor Creator"></label><label>Default prompt language<select id="defaultLanguage"><option>English</option><option>Arabic</option><option>Urdu</option></select></label><button class="btn btn-primary" id="saveSettings">Save preferences</button></section>
+          <section class="panel setting-card"><h3>Data</h3><p>Saved projects and history are stored only in this browser using LocalStorage.</p><button class="btn btn-danger" id="clearData">Clear all saved data</button></section>
+        </div>
+      </section>
+
+      <section class="page" id="page-about">
+        <div class="page-header"><div><span class="kicker">OUR STORY</span><h1>About NOOR Digital Hub</h1></div></div>
+        <div class="about-grid"><section class="panel about-card"><span class="about-mark">N</span><h2>Creative intelligence,<br><em>made beautifully simple.</em></h2><p>NOOR DIGITAL HUB is a premium creative workspace designed to help individuals and teams transform ideas into structured, useful and polished digital concepts.</p></section><section class="panel"><span class="kicker">OUR PRINCIPLES</span><h3>Clarity. Craft. Momentum.</h3><div class="values"><article><strong>01</strong><div><h4>Human-led</h4><p>Every tool supports creativity while keeping final decisions in your hands.</p></div></article><article><strong>02</strong><div><h4>Intentional</h4><p>Focused interfaces reduce friction and make professional work easier.</p></div></article><article><strong>03</strong><div><h4>Transparent</h4><p>Demo tools clearly identify when an external AI API is required.</p></div></article></div></section></div>
+      </section>
+
+      <section class="page" id="page-contact">
+        <div class="page-header"><div><span class="kicker">GET IN TOUCH</span><h1>Contact Us</h1><p>Send a message and save it as a local inquiry.</p></div></div>
+        <div class="studio-layout"><form class="studio-form panel" id="contactForm"><div class="form-grid"><label>Name<input name="name" required placeholder="Your name"></label><label>Email<input name="email" type="email" required placeholder="you@company.com"></label><label class="full">Subject<input name="subject" required placeholder="How can we help?"></label><label class="full">Message<textarea name="message" required placeholder="Tell us about your idea..."></textarea></label></div><div class="form-actions"><button type="submit" class="btn btn-primary">Send inquiry</button></div></form><aside class="panel contact-card"><span class="tool-icon gold">✉</span><h3>NOOR Digital Hub</h3><p>Creative technology for ideas that deserve to stand out.</p><div class="contact-detail"><span>◷</span><div><small>Response time</small><strong>Within 1–2 business days</strong></div></div><div class="contact-detail"><span>◎</span><div><small>Workspace</small><strong>Local demo environment</strong></div></div></aside></div>
+      </section>
+    </main>
+  </div>
+
+  <div class="modal-backdrop" id="modalBackdrop" aria-hidden="true">
+    <div class="modal" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+      <button class="modal-close" id="modalClose" aria-label="Close modal">×</button>
+      <span class="kicker">PROJECT DETAILS</span><h2 id="modalTitle">Edit project</h2>
+      <form id="editForm"><input type="hidden" name="id"><label>Name<input name="name" required></label><label>Content<textarea name="content" required></textarea></label><div class="form-actions"><button type="submit" class="btn btn-primary">Update project</button></div></form>
+    </div>
+  </div>
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+  <script src="script.js"></script>
+</body>
+</html>
